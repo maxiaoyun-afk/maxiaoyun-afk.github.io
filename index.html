@@ -4,16 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>马效云的个人主页</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:60px auto;padding:0 20px;line-height:1.7;color:#222}h1{font-size:2em}a{color:#0969da}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:60px auto;padding:0 20px;line-height:1.7;color:#222}h1{font-size:2em}a{color:#0969da}button{padding:6px 14px;cursor:pointer}</style>
 </head>
 <body>
 <h1>马效云</h1>
-<p>你好，我是马效云（maxiaoyun-afk），一名开发者爱好者，喜欢折腾免费域名、个人网站和各种小工具。</p>
+<p>你好，我是马效云（maxiaoyun-afk），一名开发者爱好者，喜欢折腾免费域名、个人网站和 JavaScript 小工具。</p>
 <h2>我的站点</h2>
 <ul>
 <li><a href="https://wall.maxiaoyun.dpdns.org">万能墙</a>（wall.maxiaoyun.dpdns.org）</li>
 <li><a href="https://github.com/maxiaoyun-afk">GitHub：maxiaoyun-afk</a></li>
 </ul>
+<h2>JavaScript 小工具</h2>
+<p>当前时间：<span id="clock">加载中…</span></p>
+<p><button id="greet">点我打个招呼</button> <span id="msg"></span></p>
+<script>
+function tick(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-CN');}
+tick();setInterval(tick,1000);
+document.getElementById('greet').addEventListener('click',function(){document.getElementById('msg').textContent='你好，欢迎来到我的主页！';});
+</script>
 <h2>联系方式</h2>
 <p>邮箱：<a href="mailto:1218432414@qq.com">1218432414@qq.com</a></p>
 <p>这个页面托管在 GitHub Pages 上，作为我的个人主页与项目入口。</p>
